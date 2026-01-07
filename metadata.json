@@ -1,0 +1,7 @@
+{
+  "name": "AI Virtual Try-On",
+  "description": "A modern web application that uses AI to let you virtually try on clothes. Upload a photo of a person and a clothing item to see the result.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
